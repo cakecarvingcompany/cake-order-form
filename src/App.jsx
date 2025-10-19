@@ -92,7 +92,7 @@ Total Price: $${parseFloat(orderData.totalPrice).toFixed(2)}
 Amount Payable Today: $${parseFloat(orderData.amountPayableToday).toFixed(2)}
 Amount Payable While Pickup: $${parseFloat(orderData.amountPayableWhilePickup).toFixed(2)}
 
-Please confirm this order.
+*I have reviewed all the order details and agree to the Terms and Conditions, including the Texas Cottage Food Law disclosure and the Artistic Interpretation clause (final design will reflect the inspiration and our unique style). Please consider this my final, confirmed order.*
         `.trim(); 
 
         const encodedMessage = encodeURIComponent(message);
@@ -249,15 +249,22 @@ const CustomerReviewForm = ({ orderData, handleCustomerSubmission }) => {
                     <li><span className="font-semibold">No Cancellations:</span> All confirmed orders are final; no refunds/cancellations after deposit.</li>
                 </ul>
 
-                <h4 className="text-md font-semibold text-gray-800 mb-1 font-['Lato']">2. Design & Appearance</h4>
+                <h4 className="text-md font-semibold text-gray-800 mb-1 font-['Lato']">2. Texas Cottage Food Law</h4>
+                <ul className="list-disc list-inside text-gray-700 text-sm space-y-1 mb-3 font-['Lato']">
+                    <li>This food is prepared under the<span className="font-semibold">Texas Cottage Food Law.</span></li>
+                    <li><span className="font-semibold">THIS PRODUCT WAS PRODUCED IN A PRIVATE RESIDENCE THAT IS NOT SUBJECT TO GOVERNMENTAL LICENSING OR INSPECTION.</span></li>
+                    <li>We prioritize safe and hygienic preparation.</li>
+                </ul>
+            
+
+                <h4 className="text-md font-semibold text-gray-800 mb-1 font-['Lato']">3. Design & Appearance</h4>
                 <ul className="list-disc list-inside text-gray-700 text-sm space-y-1 mb-3 font-['Lato']">
                     <li><span className="font-semibold">Artistic Interpretation:</span> We will create a beautiful cake inspired by your chosen reference photos. However, many reference pictures, especially those that are computer or AI-generated, are not 100% replicable.</li>
                     <li><span className="font-semibold">Final Product:</span> Please do not expect a cake that is an exact duplicate of the reference picture. The final design will be a professional interpretation of your request, reflecting our unique style and artistic expertise. You can view examples of our finished work on our Instagram profile to see our quality and style.</li>
+                    <li><span className="font-semibold">Cake Inscriptions & Accessories:</span> The total price includes basic decorations only. Any special inscription (e.g., "Happy Birthday"), custom toppers (e.g., name, age, figurines), or special design elements must be explicitly requested and agreed upon before the order is confirmed. Such additions may incur an additional fee. Requests made at the time of pickup cannot be accommodated.</li>
                 </ul>
 
-                <h4 className="text-md font-semibold text-gray-800 mb-1 font-['Lato']">3. Texas Cottage Food Law</h4>
-                <p className="text-gray-700 text-sm mb-3 font-['Lato']">This food is prepared in a home kitchen and is not inspected by state/local health departments, as required by law. We prioritize safe and hygienic preparation.</p>
-
+                
                 <h4 className="text-md font-semibold text-gray-800 mb-1 font-['Lato']">4. Customer Responsibility</h4>
                 <ul className="list-disc list-inside text-gray-700 text-sm space-y-1">
                     <li><span className="font-semibold">Pickup/Transport:</span> Cake Carving By Shivani is not responsible for damage after pickup.</li>
@@ -276,6 +283,12 @@ const CustomerReviewForm = ({ orderData, handleCustomerSubmission }) => {
                 <label htmlFor="termsAccepted" className="ml-3 text-gray-800 text-base font-medium select-none font-['Lato']">
                     I have read and agree to the terms and conditions.
                 </label>
+            </div>
+
+            <div className="bg-gray-50 p-4 rounded-lg border border-gray-200 mb-6 shadow-inner">
+                <p className="text-gray-800 text-sm font-bold font-['Lato']">
+                    Click below to open WhatsApp. You must send the auto-filled message to confirm your order.
+                </p>
             </div>
 
             <button
